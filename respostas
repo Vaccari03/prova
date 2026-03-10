@@ -1,0 +1,22 @@
+QUESTAO 1: isso significa que ela é a classe mãe e se tentar criar o objeto diretamente dela vai dar erro pois não é possivel criar diretamente de uma classe abstrata
+QUESTAO 2: o sinal de mais representa que o objeto é publico eo de menos representa que o objeto é privado
+QUESTAO 3: as setas indicam que a classe desenvolvedor e gerente são classes que herdam da classe funcionario
+QUESTAO 4: o diagrama obriga a usar esse metetodo para que cada classe mude os numeros que serão calculados eo principio que me permite fazer isso é o encapsulamento
+QUESTAO 5: ele pode ser resolvido com um construtor
+
+
+                                                TEORIA
+
+1: POO é um paradigama de progamação que me permite  manipular os objetos , vatagem de facilitar como o codigo funciona e deixando o codigo menor
+
+2: a classe é tipo uma caixa e é um jeito de seperar e manipular os objetos
+
+3 objeto é oque você manipula sendo que a classe serve para guardar os objetos dentro dela
+
+3: a herança seria a classe mãe partilhando metodos e gurdando objetos com ela para as classes filhas utilizarem metodos dela , vatagem e com uma classe só podendo utilizar metodos de forma diferente
+
+4: a classe abstrata é uma classe que não pode ser instanciada, ela deve ser utilizada quando quiser fazer um codigo que use herança
+
+5: 
+
+6
